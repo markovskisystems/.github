@@ -18,12 +18,13 @@ Per-agent credentials, structured JSON audit telemetry, prompt-injection honeypo
 Python · FastAPI · SQLite · JWT
 
 ### [CyberGuard](https://github.com/markovskisystems/CyberGuard) — detection
-Lightweight threat-detection prototype: log parsing, SQLite event correlation,
-and SIEM-style alerts on brute-force patterns. Python · SQL · Linux scripting
+Threat detection for SSH logs and AI-agent telemetry: ingests Scopr audit
+events and detects scope probing, denial bursts, and post-revocation
+credential use. Python · SQL · Linux scripting
 
 ## Roadmap
 
-- Connect Scopr audit telemetry into CyberGuard detection
+- Closed loop: CyberGuard detection triggers automatic Scopr revocation
 - Scopr guard for MCP tool servers
 - Prompt-injection scanner for agent endpoints
 
