@@ -33,11 +33,28 @@ Python · SQL · Linux scripting
 **[markovskisystems.github.io](https://markovskisystems.github.io/)** —
 can you trick the AI into deleting everything?
 
-## Roadmap
+## Shipped
 
-- Task contracts: intent + limits + expiry bound into every token
-- Done-claim verification: referee checks the real system before trusting "done"
-- Signed verdict receipts for every job and conflict
+- **Resource claims** (Scopr v0.3.3+): path-level claims, conflict →
+  stop-and-ask, duplicate-session detection, heartbeat expiry
+- **Task contracts** (v0.3.4): intent + scopes + limits + budget + expiry
+  hashed into every token
+- **Done-claim verification** (v0.3.5): probes check reality — including
+  "done means the PR merged" — VERIFIED / PARTIAL / FALSE
+- **Sabotage signals** (CyberGuard v0.2.3): claim-conflict bursts,
+  false-done patterns, contract abuse → auto-revoke
+- **Signed verdict receipts** (v0.3.6): tamper-evident proof per job
+
+## Validated on real data
+
+Shadow replay of 250,000 real agent sessions (AgentLogs, CC BY 4.0):
+18,100 cross-owner overlaps; 64 same-file conflicts in the file-level
+sample. After fixes: 947/953 sessions granted, duplicates caught, only
+true collisions stopped.
+
+## Next
+
+Show HN (January 2027), buyer conversations, one pilot.
 
 ## Connect
 
