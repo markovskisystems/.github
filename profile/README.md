@@ -29,6 +29,12 @@ post-revocation credential use in agent telemetry — and can revoke a rogue
 agent automatically, no human in the loop.
 Python · SQL · Linux scripting
 
+### [Witnesr](https://github.com/markovskisystems/witnesr) — evidence
+The referee's witness: hash-chained, Ed25519-signed verdict ledger,
+replay, and evidence packs anyone can verify offline with the public
+key only. *Scopr authorizes. Tripwr detects. Witnesr proves.*
+Python · SQLite · Ed25519
+
 ### Demo — try to break it
 **[markovskisystems.github.io](https://markovskisystems.github.io/)** —
 can you trick the AI into deleting everything?
@@ -51,15 +57,13 @@ can you trick the AI into deleting everything?
 Shadow replay of 13,358 real edit sessions (AgentLogs, CC BY 4.0):
 13,126 granted (98.3%), 56 cross-owner hard stops, 176 duplicate
 sessions caught. Adversarially tested daily: 136 attacks, 21
-vulnerabilities found and fixed. **Suite v3**: Scopr (54 tests) ·
-Tripwr (23 tests) · Demo — one version across the whole suite.
+vulnerabilities found and fixed. **Suite v4.0**: Scopr (64 tests) ·
+Tripwr (30 tests) · Witnesr (19 tests) · Demo — one version across
+the whole suite.
 
 ## Next
 
 Show HN (January 2027), buyer conversations, one pilot.
-Suite v4 (2027): **Witnesr** — the evidence layer. Replayable verdicts,
-insurance/audit packs, cross-owner neutral records.
-*Scopr authorizes. Tripwr detects. Witnesr proves.*
 
 ## Connect
 
