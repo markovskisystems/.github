@@ -23,7 +23,7 @@ tokens, resource claims with declared intent (conflicting claim →
 **stop-and-ask** verdict), instant revocation, structured audit telemetry.
 Python · FastAPI · SQLite · JWT
 
-### [Tripwr](https://github.com/markovskisystems/Tripwr) — detection & auto-revoke
+### [Tripwr](https://github.com/markovskisystems/tripwr) — detection & auto-revoke
 The referee's eyes: detects scope probing, denial bursts, and
 post-revocation credential use in agent telemetry — and can revoke a rogue
 agent automatically, no human in the loop.
@@ -41,20 +41,25 @@ can you trick the AI into deleting everything?
   hashed into every token
 - **Done-claim verification** (v0.3.5): probes check reality — including
   "done means the PR merged" — VERIFIED / PARTIAL / FALSE
-- **Sabotage signals** (Tripwr v0.2.3): claim-conflict bursts,
-  false-done patterns, contract abuse → auto-revoke
+- **Sabotage signals** (Tripwr v0.3.2): claim-conflict bursts,
+  false-done patterns, contract abuse, duplicate sessions, root-claim
+  grabs → auto-revoke
 - **Signed verdict receipts** (v0.3.6): tamper-evident proof per job
 
 ## Validated on real data
 
-Shadow replay of 250,000 real agent sessions (AgentLogs, CC BY 4.0):
-18,100 cross-owner overlaps; 64 same-file conflicts in the file-level
-sample. After fixes: 947/953 sessions granted, duplicates caught, only
-true collisions stopped.
+Shadow replay of 13,358 real edit sessions (AgentLogs, CC BY 4.0):
+13,126 granted (98.3%), 56 cross-owner hard stops, 176 duplicate
+sessions caught. Adversarially tested daily: 136 attacks, 21
+vulnerabilities found and fixed. Scopr v0.3.13 (51 tests) ·
+Tripwr v0.3.2 (23 tests) · Demo v3.
 
 ## Next
 
 Show HN (January 2027), buyer conversations, one pilot.
+Suite v4 (2027): **Witnesr** — the evidence layer. Replayable verdicts,
+insurance/audit packs, cross-owner neutral records.
+*Scopr authorizes. Tripwr detects. Witnesr proves.*
 
 ## Connect
 
