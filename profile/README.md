@@ -41,7 +41,7 @@ can you trick the AI into deleting everything?
   hashed into every token
 - **Done-claim verification** (v0.3.5): probes check reality — including
   "done means the PR merged" — VERIFIED / PARTIAL / FALSE
-- **Sabotage signals** (Tripwr v0.3.2): claim-conflict bursts,
+- **Sabotage signals** (Tripwr): claim-conflict bursts,
   false-done patterns, contract abuse, duplicate sessions, root-claim
   grabs → auto-revoke
 - **Signed verdict receipts** (v0.3.6): tamper-evident proof per job
@@ -51,8 +51,8 @@ can you trick the AI into deleting everything?
 Shadow replay of 13,358 real edit sessions (AgentLogs, CC BY 4.0):
 13,126 granted (98.3%), 56 cross-owner hard stops, 176 duplicate
 sessions caught. Adversarially tested daily: 136 attacks, 21
-vulnerabilities found and fixed. Scopr v0.3.14 (54 tests) ·
-Tripwr v0.3.2 (23 tests) · Demo v3.
+vulnerabilities found and fixed. **Suite v3**: Scopr (54 tests) ·
+Tripwr (23 tests) · Demo — one version across the whole suite.
 
 ## Next
 
