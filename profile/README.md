@@ -23,7 +23,7 @@ tokens, resource claims with declared intent (conflicting claim →
 **stop-and-ask** verdict), instant revocation, structured audit telemetry.
 Python · FastAPI · SQLite · JWT
 
-### [CyberGuard](https://github.com/markovskisystems/CyberGuard) — detection & auto-revoke
+### [Tripwr](https://github.com/markovskisystems/Tripwr) — detection & auto-revoke
 The referee's eyes: detects scope probing, denial bursts, and
 post-revocation credential use in agent telemetry — and can revoke a rogue
 agent automatically, no human in the loop.
@@ -41,7 +41,7 @@ can you trick the AI into deleting everything?
   hashed into every token
 - **Done-claim verification** (v0.3.5): probes check reality — including
   "done means the PR merged" — VERIFIED / PARTIAL / FALSE
-- **Sabotage signals** (CyberGuard v0.2.3): claim-conflict bursts,
+- **Sabotage signals** (Tripwr v0.2.3): claim-conflict bursts,
   false-done patterns, contract abuse → auto-revoke
 - **Signed verdict receipts** (v0.3.6): tamper-evident proof per job
 
