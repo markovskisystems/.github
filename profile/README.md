@@ -57,8 +57,8 @@ can you trick the AI into deleting everything?
 Shadow replay of 13,358 real edit sessions (AgentLogs, CC BY 4.0):
 13,126 granted (98.3%), 56 cross-owner hard stops, 176 duplicate
 sessions caught. Adversarially tested daily: 136 attacks, 21
-vulnerabilities found and fixed. **Suite v4.3**: Scopr (107 tests) ·
-Tripwr (73 tests) · Witnesr (41 tests) · Demo — one version across
+vulnerabilities found and fixed. **Suite v4.4**: Scopr (182 tests) ·
+Tripwr (117 tests) · Witnesr (90 tests) · Demo — one version across
 the whole suite.
 
 ## Next
