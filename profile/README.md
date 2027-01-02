@@ -54,12 +54,12 @@ can you trick the AI into deleting everything?
 
 ## Validated on real data
 
-Shadow replay of 15,406 real edit sessions (AgentLogs, CC BY 4.0):
-98.39% granted, 62 cross-owner hard stops, 186 duplicate
+Shadow replay of 17,241 real edit sessions (AgentLogs, CC BY 4.0):
+98.51% granted, 65 cross-owner hard stops, 186 duplicate
 sessions caught. Tripwr false-positive revocation rate on clean
 traffic: 0.045%. Adversarially tested daily, break-fix-break.
-Verdicts auto-seal into Witnesr. 483 tests across the suite. **Suite v4.7**: Scopr (205 tests) ·
-Tripwr (157 tests) · Witnesr (121 tests) · Demo — one version across
+Verdicts auto-seal into Witnesr. 564 tests across the suite. **Suite v4.8**: Scopr (257 tests) ·
+Tripwr (176 tests) · Witnesr (131 tests) · Demo — one version across
 the whole suite.
 
 ## Next
